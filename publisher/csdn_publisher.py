@@ -129,5 +129,5 @@ def csdn_publisher(driver, content=None):
 
     # 发布
     if auto_publish:
-        publish_button = driver.find_element(By.XPATH, '//div[@class="modal__button-bar")]//button[contains(text(),"发布文章")]')
+        publish_button = driver.find_element(By.XPATH, '//div[@class="modal__button-bar"]//button[contains(text(),"发布文章")]')
         publish_button.click()
